@@ -1,0 +1,135 @@
+{
+  "project_info": {
+    "project_number": "1092013916238",
+    "firebase_url": "https://smilestoneuser-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smilestoneuser",
+    "storage_bucket": "smilestoneuser.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092013916238:android:1d94607db06bf7ab9c431f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1092013916238-92bqdlaq752dteo41357j7u9dgc31l8k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_application_1",
+            "certificate_hash": "6b56fddd6e48b35f7e5764c2b8fdd9f9d32652ca"
+          }
+        },
+        {
+          "client_id": "1092013916238-krk5fl310r6vd94afuedc7hp7dnq8job.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz3meeLtKYkagNpCRiEmqrpz8eHuDuvi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1092013916238-krk5fl310r6vd94afuedc7hp7dnq8job.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1092013916238-kjuscf0sq466jtpfafa0g297n0hb9jdj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterApplication2"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092013916238:android:c27d284ee0b0a2959c431f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1092013916238-krk5fl310r6vd94afuedc7hp7dnq8job.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz3meeLtKYkagNpCRiEmqrpz8eHuDuvi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1092013916238-krk5fl310r6vd94afuedc7hp7dnq8job.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1092013916238-kjuscf0sq466jtpfafa0g297n0hb9jdj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterApplication2"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092013916238:android:e277426f504dc3be9c431f",
+        "android_client_info": {
+          "package_name": "com.smilestones.childtracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1092013916238-1tp28mbhsd67tdp7j6s9a8cpj9cm5d81.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.smilestones.childtracker",
+            "certificate_hash": "b3053cbb644e5b8ff98c2df67c0ea9ce1d930c82"
+          }
+        },
+        {
+          "client_id": "1092013916238-krk5fl310r6vd94afuedc7hp7dnq8job.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz3meeLtKYkagNpCRiEmqrpz8eHuDuvi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1092013916238-krk5fl310r6vd94afuedc7hp7dnq8job.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1092013916238-kjuscf0sq466jtpfafa0g297n0hb9jdj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterApplication2"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
